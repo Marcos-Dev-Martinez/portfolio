@@ -643,8 +643,38 @@
          Se dice claro en la tarjeta y en la ficha. -->
     <div class="proyectos-ia">
       <h3 class="rotulo" data-reveal="fade-up">Hechos con IA</h3>
-      <p class="proyectos-ia-nota" data-reveal="fade-up">Fuera de la web. En estos dos el código lo escribió la IA: yo puse la idea, dirigí el diseño y los probé.</p>
+      <p class="proyectos-ia-nota" data-reveal="fade-up">En estos proyectos el código lo escribió la IA y yo los dirigí: decidí qué hacían y cómo se veían, y los probé.</p>
       <div class="projects-grid" data-stagger>
+      <article class="project-card" data-reveal="fade-up" aria-labelledby="p-gremio">
+        <div class="project-img">
+          <img src="img/proyectos/gremio-800.webp"
+               srcset="img/proyectos/gremio-480.webp 480w, img/proyectos/gremio-800.webp 800w"
+               sizes="(min-width: 1100px) 30vw, (min-width: 769px) 45vw, 90vw"
+               alt="Portada de Gremio Gamer: «Tu PC, elegido pieza a pieza y montado en nuestro taller», con los botones de configurar y ver equipos y el dibujo de una torre con el equipo destacado Gremio Arena a 1.258,40 €."
+               width="800" height="450" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <p class="project-kicker">Proyecto de clase · 1.º de SMR</p>
+          <div class="project-tags" aria-label="Tecnologías usadas">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Firebase</span>
+          </div>
+          <h4 class="project-title" id="p-gremio">Gremio Gamer</h4>
+          <p class="project-desc">
+            Web de la tienda ficticia de PCs a medida de nuestro proyecto de clase: catálogo, configurador que comprueba la compatibilidad de las piezas y presupuesto. Desarrollada con IA: dirigí el diseño y las pruebas.
+          </p>
+          <div class="project-links">
+            <!-- Añadir «Ver web» cuando esté publicada -->
+            <button type="button" class="project-ficha" commandfor="ficha-gremio" command="show-modal" aria-haspopup="dialog">
+              Saber más<span class="mas" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 1v8M1 5h8"/></svg></span>
+              <span class="sr-only">sobre Gremio Gamer</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
       <article class="project-card" data-reveal="fade-up" aria-labelledby="p-vacuum">
         <div class="project-img">
           <img src="img/proyectos/vacuum-800.webp"
@@ -673,6 +703,35 @@
             <button type="button" class="project-ficha" commandfor="ficha-vacuum" command="show-modal" aria-haspopup="dialog">
               Saber más<span class="mas" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 1v8M1 5h8"/></svg></span>
               <span class="sr-only">sobre Vacuum a Ghost</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-reveal="fade-up" aria-labelledby="p-midia">
+        <div class="project-img">
+          <img src="img/proyectos/midia-800.webp"
+               srcset="img/proyectos/midia-480.webp 480w, img/proyectos/midia-800.webp 800w"
+               sizes="(min-width: 1100px) 30vw, (min-width: 769px) 45vw, 90vw"
+               alt="Portada de Mi Día: el nombre de la app junto a un dibujo de la Isla Dinámica con el progreso del día y los vasos de agua, y un calendario de colores."
+               width="800" height="450" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <p class="project-kicker">Uso personal · Sin publicar</p>
+          <div class="project-tags" aria-label="Tecnologías usadas">
+            <span class="tag">Swift</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">SwiftData</span>
+            <span class="tag">ActivityKit</span>
+          </div>
+          <h4 class="project-title" id="p-midia">Mi Día</h4>
+          <p class="project-desc">
+            Mi panel de hábitos para iPhone: hábitos, objetivos, agua y ánimo, con la Isla Dinámica. Desarrollada con IA: dirigí el diseño y las pruebas.
+          </p>
+          <div class="project-links">
+            <button type="button" class="project-ficha" commandfor="ficha-midia" command="show-modal" aria-haspopup="dialog">
+              Saber más<span class="mas" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 1v8M1 5h8"/></svg></span>
+              <span class="sr-only">sobre Mi Día</span>
             </button>
           </div>
         </div>
@@ -974,6 +1033,46 @@
     </div>
   </dialog>
 
+  <dialog class="ficha" id="ficha-gremio" aria-labelledby="ficha-gremio-t" aria-describedby="ficha-gremio-d" closedby="any" data-lenis-prevent>
+    <div class="ficha-caja">
+      <div class="ficha-barra">
+        <p class="ficha-tipo">Proyecto de clase · 1.º de SMR · Hecha con IA</p>
+        <button type="button" class="ficha-cerrar" commandfor="ficha-gremio" command="close"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg><span class="sr-only">Cerrar</span></button>
+      </div>
+      <h2 class="ficha-titulo ficha-entra" id="ficha-gremio-t">Gremio Gamer</h2>
+      <p class="ficha-resumen ficha-entra" id="ficha-gremio-d">La web de Negocios Informáticos del Gremio Gamer, la tienda ficticia de montaje de PCs a medida que nos inventamos Enrique Segura y yo para el proyecto de 1.º de SMR. La web es mi parte.</p>
+      <div class="ficha-img ficha-entra">
+        <img src="img/proyectos/gremio-config-800.webp" srcset="img/proyectos/gremio-config-800.webp 800w, img/proyectos/gremio-config-1280.webp 1280w"
+             sizes="(min-width: 840px) 780px, 100vw" alt="Configurador de Gremio Gamer: a la izquierda, un desplegable por pieza; a la derecha, «Mi configuración» con el precio de cada pieza, la base imponible, el IVA, el total de 1.258,40 € y las comprobaciones de compatibilidad, todas correctas." width="800" height="450" loading="lazy" decoding="async">
+      </div>
+      <div class="ficha-cols ficha-entra">
+        <div>
+          <h3>Qué tiene</h3>
+          <ul>
+            <li>Un catálogo de cinco equipos montados, con filtros por uso (gaming, creadores, oficina y estudio) y un botón «Personalizar» que carga cada uno en el configurador.</li>
+            <li>Un configurador que comprueba la compatibilidad: el socket del procesador y la placa, el tipo de RAM, si hace falta gráfica dedicada, el formato de la placa en la caja, la longitud de la gráfica, la potencia de la fuente, el disipador y el Wi-Fi.</li>
+            <li>El total con el 21 % de IVA, que se actualiza al momento.</li>
+            <li>Un formulario de presupuesto que prepara un correo con la configuración elegida, o la copia para pegarla donde quieras.</li>
+            <li>Condiciones claras: entrega en 5 días laborables, garantía del fabricante más 1 año de montaje, pago 50 % y 50 % y presupuestos válidos 15 días.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Cómo está hecha</h3>
+          <ul>
+            <li>Una sola página con HTML, CSS y JavaScript, sin frameworks ni dependencias.</li>
+            <li>Adaptada a móvil, con el aviso legal, la privacidad y las cookies en una ventana dentro de la propia página.</li>
+            <li>Todos los datos de la empresa (dirección, teléfono, correo y NIF) son ficticios.</li>
+            <li>El código lo escribió la IA; yo dirigí el diseño y las pruebas.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ficha-pie ficha-entra">
+        <div class="project-tags" aria-label="Tecnologías usadas"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Firebase</span></div>
+        <div class="ficha-enlaces"></div>
+      </div>
+    </div>
+  </dialog>
+
   <dialog class="ficha" id="ficha-vacuum" aria-labelledby="ficha-vacuum-t" aria-describedby="ficha-vacuum-d" closedby="any" data-lenis-prevent>
     <div class="ficha-caja">
       <div class="ficha-barra">
@@ -1009,6 +1108,58 @@
       <div class="ficha-pie ficha-entra">
         <div class="project-tags" aria-label="Tecnologías usadas"><span class="tag">Roblox Studio</span><span class="tag">Luau</span><span class="tag">Claude + MCP</span></div>
         <div class="ficha-enlaces"><a href="https://www.roblox.com/games/82382808350997" target="_blank" rel="noopener noreferrer" class="project-link">Jugar en Roblox <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg><span class="sr-only">Vacuum a Ghost en Roblox (se abre en una pestaña nueva)</span></a></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="ficha" id="ficha-midia" aria-labelledby="ficha-midia-t" aria-describedby="ficha-midia-d" closedby="any" data-lenis-prevent>
+    <div class="ficha-caja">
+      <div class="ficha-barra">
+        <p class="ficha-tipo">App para iPhone · Hecha con IA · Uso personal</p>
+        <button type="button" class="ficha-cerrar" commandfor="ficha-midia" command="close"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg><span class="sr-only">Cerrar</span></button>
+      </div>
+      <h2 class="ficha-titulo ficha-entra" id="ficha-midia-t">Mi Día</h2>
+      <p class="ficha-resumen ficha-entra" id="ficha-midia-d">Una app nativa para organizar mi día a día: apunto mis hábitos, sigo mis objetivos del mes, me recuerda beber agua y me enseña en un calendario qué días he fallado y en qué. Empezó como un prototipo web y ahora la uso todos los días.</p>
+      <div class="ficha-img ficha-entra">
+        <img src="img/proyectos/midia-800.webp" srcset="img/proyectos/midia-480.webp 480w, img/proyectos/midia-800.webp 800w, img/proyectos/midia-1280.webp 1280w"
+             sizes="(min-width: 840px) 780px, 100vw" alt="Portada de Mi Día: el nombre de la app junto a un dibujo de la Isla Dinámica con el progreso del día y los vasos de agua, y un calendario de colores." width="800" height="450" loading="lazy" decoding="async">
+      </div>
+      <div class="ficha-cols ficha-entra">
+        <div>
+          <h3>Qué hace</h3>
+          <ul>
+            <li>Hábitos a mi medida: de sí o no (hacer la cama) o con cantidad (dormir 9 h), en los días que elijo, y también temporales, como un reto de tres semanas.</li>
+            <li>Objetivos del mes que se cuentan solos con un hábito o a mano, y otros sin número, como «Vocalizar mejor», unidos al hábito con el que practico.</li>
+            <li>Un calendario de colores con los días que fallé y en qué hábito.</li>
+            <li>Gráficas por hábito: rachas, evolución del mes y qué días de la semana me cuestan más.</li>
+            <li>Un diario de ánimo con una nota al día; la app lo cruza con los hábitos y saca «descubrimientos».</li>
+            <li>En la Isla Dinámica: el progreso del día, los vasos de agua, la cuenta atrás hasta el próximo aviso, un botón de «+1 vaso» y un temporizador para los hábitos que se miden en minutos.</li>
+            <li>Avisos de agua y un recordatorio por hábito que solo salta si todavía no lo he hecho.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Cómo está hecha</h3>
+          <ul>
+            <li>Swift y SwiftUI en Xcode. Antes hice un prototipo web para decidir el diseño y los colores.</li>
+            <li>Todo se guarda en el propio iPhone con SwiftData: sin servidores, sin cuentas y sin internet, así que es rápida y privada.</li>
+            <li>Las estadísticas, las rachas y los descubrimientos los calcula la app a partir de mis registros.</li>
+            <li>ActivityKit y WidgetKit para la Isla Dinámica, App Intents para sus botones, Swift Charts para las gráficas y UserNotifications para los avisos.</li>
+            <li>El código lo escribió la IA; yo dirigí el diseño y las pruebas.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Retos que resolvimos</h3>
+          <ul>
+            <li>La Isla Dinámica sin servidor: suele actualizarse con notificaciones push, y la cuenta gratuita de Apple no las permite. Se resolvió con vistas que iOS anima solo (cuentas atrás y barras de progreso) y con fechas de caducidad para que se redibuje en el momento justo.</li>
+            <li>El «+1 vaso» funciona con la app cerrada: usa Live Activity Intents, que se ejecutan sin abrirla y comparten la misma base de datos.</li>
+            <li>iOS solo deja programar 64 avisos: el cupo se reparte entre el agua, los recordatorios de hábitos y el temporizador.</li>
+            <li>Mi Mac es de 2020, con procesador Intel, y no admite el último Xcode: trabajé con Xcode 26.3, instalándola en un iPhone con iOS 27.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ficha-pie ficha-entra">
+        <div class="project-tags" aria-label="Tecnologías usadas"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">SwiftData</span><span class="tag">ActivityKit</span><span class="tag">WidgetKit</span><span class="tag">App Intents</span><span class="tag">Swift Charts</span><span class="tag">UserNotifications</span><span class="tag">Xcode</span></div>
+        <div class="ficha-enlaces"><p class="ficha-nota">No está en la App Store: es solo para mí.</p></div>
       </div>
     </div>
   </dialog>

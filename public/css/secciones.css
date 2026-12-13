@@ -272,7 +272,10 @@ html:has(.ficha[open]) { overflow: hidden; }
 }
 .ficha-capturas img { width: min(240px, 44%); height: auto; border-radius: 22px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); }
 .ficha-cols { display: grid; gap: 1.75rem 2.75rem; margin-top: 2rem; }
-@media (min-width: 700px) { .ficha-cols { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 700px) {
+  .ficha-cols { grid-template-columns: 1fr 1fr; }
+  .ficha-cols > :nth-child(3):last-child { grid-column: 1 / -1; }   /* tercera lista (retos): a todo el ancho */
+}
 .ficha-cols h3 {
   font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500;
   letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted);
