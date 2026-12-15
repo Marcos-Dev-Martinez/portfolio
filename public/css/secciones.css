@@ -184,18 +184,10 @@
 .project-link svg { width: 14px; height: 14px; }
 .project-code svg { width: 15px; height: 15px; }
 
-/* Proyecto destacado: ocupa todo el ancho. En el paso 4 se convierte
-   en caso de estudio (problema → decisión → cómo → resultado). */
-.project-destacado { grid-column: 1 / -1; }
-.project-destacado .project-kicker {
-  font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em;
-  text-transform: uppercase; color: var(--green); margin-bottom: 0.6rem;
-}
-@media (min-width: 900px) {
-  .project-destacado { flex-direction: row; }
-  .project-destacado .project-img { flex: 0 0 58%; aspect-ratio: auto; min-height: 340px; }
-  .project-destacado .project-body { padding: 2rem; justify-content: center; }
-  .project-destacado .project-title { font-size: 1.5rem; }
+/* Todas las tarjetas igual de grandes: con varias columnas, cada fila mide lo
+   que la tarjeta más alta (en el móvil, una columna, cada una lo suyo). */
+@media (min-width: 769px) {
+  .projects-grid { grid-auto-rows: 1fr; }
 }
 
 .project-kicker {

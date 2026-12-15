@@ -14,6 +14,7 @@ import { iniciarNav } from './nav.js';
 import { iniciarFormulario } from './form.js';
 import { iniciarCertificados } from './certs.js';
 import { iniciarFichas } from './fichas.js';
+import { iniciarTarjetas } from './tarjetas.js';
 
 const html = document.documentElement;
 
@@ -59,6 +60,7 @@ arrancar('nav', iniciarNav);
 arrancar('formulario', iniciarFormulario);
 arrancar('certificados', iniciarCertificados);
 arrancar('fichas', iniciarFichas);
+arrancar('tarjetas', iniciarTarjetas);
 arrancar('año', () => {
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
