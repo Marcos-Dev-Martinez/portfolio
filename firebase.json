@@ -6,6 +6,18 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/",
+        "destination": "https://marcosmartinezdev.com/",
+        "type": 301
+      },
+      {
+        "source": "/:path*",
+        "destination": "https://marcosmartinezdev.com/:path",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "/",
